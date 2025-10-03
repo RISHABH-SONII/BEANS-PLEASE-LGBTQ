@@ -231,6 +231,17 @@ class Login extends StatelessWidget {
                   ),
                 ],
               ),
+              6.height,
+              Center(
+                child: Text(
+                  "For Legal Lesbians Only".tr().toString(),
+                  style: TextStyle(
+                      color: const Color.fromARGB(255, 255, 255, 255),
+                      fontSize: 18,
+                      fontWeight: FontWeight.normal),
+                ),
+              ),
+              // 6.height,
               //Spacer(),
               Container(
                 height: 150,

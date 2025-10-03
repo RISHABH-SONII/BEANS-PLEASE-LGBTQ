@@ -185,7 +185,7 @@ class _OTPState extends State<OTP> {
             children: <Widget>[
               Container(
                 child: Image.asset(
-                  "asset/loveFurries3.jpg",
+                  "asset/beansplease1.jpg",
                   fit: BoxFit.contain,
                   height: 300,
                   width: MediaQuery.of(context).size.width,

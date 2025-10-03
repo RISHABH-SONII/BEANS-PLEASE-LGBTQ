@@ -18,11 +18,12 @@ class SelectInterest extends StatefulWidget {
 }
 
 class _SelectInterestState extends State<SelectInterest> {
-  bool maleMan = false;
+  // bool maleMan = false;
   bool femaleWomen = false;
-  bool transMan = false;
-  bool transWomen = false;
-  bool everyone = false;
+
+  // bool transMan = false;
+  // bool transWomen = false;
+  // bool everyone = false;
   bool select = false;
   final _scaffoldKey = GlobalKey<ScaffoldState>();
 
@@ -60,30 +61,30 @@ class _SelectInterestState extends State<SelectInterest> {
               crossAxisAlignment: CrossAxisAlignment.center,
               mainAxisAlignment: MainAxisAlignment.center,
               children: <Widget>[
-                OutlinedButton(
-                  child: Container(
-                    height: MediaQuery.of(context).size.height * .065,
-                    width: MediaQuery.of(context).size.width * .75,
-                    child: Center(
-                        child: Text("MALE/MAN".tr().toString(),
-                            style: TextStyle(
-                                fontSize: 20,
-                                color: maleMan ? primaryColor : secondryColor,
-                                fontWeight: FontWeight.bold))),
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      maleMan = !maleMan;
-                      femaleWomen = false;
-                      transMan = false;
-                      transWomen = false;
-                      everyone = false;
-                    });
-                  },
-                ),
-                SizedBox(
-                  height: 10,
-                ),
+                // OutlinedButton(
+                //   child: Container(
+                //     height: MediaQuery.of(context).size.height * .065,
+                //     width: MediaQuery.of(context).size.width * .75,
+                //     child: Center(
+                //         child: Text("MALE/MAN".tr().toString(),
+                //             style: TextStyle(
+                //                 fontSize: 20,
+                //                 color: maleMan ? primaryColor : secondryColor,
+                //                 fontWeight: FontWeight.bold))),
+                //   ),
+                //   onPressed: () {
+                //     setState(() {
+                //       maleMan = !maleMan;
+                //       femaleWomen = false;
+                //       transMan = false;
+                //       transWomen = false;
+                //       everyone = false;
+                //     });
+                //   },
+                // ),
+                // SizedBox(
+                //   height: 10,
+                // ),
                 OutlinedButton(
                   child: Container(
                     height: MediaQuery.of(context).size.height * .065,
@@ -98,81 +99,81 @@ class _SelectInterestState extends State<SelectInterest> {
                   ),
                   onPressed: () {
                     setState(() {
-                      maleMan = false;
+                      // maleMan = false;
                       femaleWomen = !femaleWomen;
-                      transMan = false;
-                      transWomen = false;
-                      everyone = false;
+                      // transMan = false;
+                      // transWomen = false;
+                      // everyone = false;
                     });
                   },
                 ),
-                SizedBox(height: 10),
-                OutlinedButton(
-                  child: Container(
-                    height: MediaQuery.of(context).size.height * .065,
-                    width: MediaQuery.of(context).size.width * .75,
-                    child: Center(
-                        child: Text("TRANS-MAN".tr().toString(),
-                            style: TextStyle(
-                                fontSize: 20,
-                                color: transMan ? primaryColor : secondryColor,
-                                fontWeight: FontWeight.bold))),
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      maleMan = false;
-                      femaleWomen = false;
-                      transMan = !transMan;
-                      transWomen = false;
-                      everyone = false;
-                    });
-                  },
-                ),
-                SizedBox(height: 10),
-                OutlinedButton(
-                  child: Container(
-                    height: MediaQuery.of(context).size.height * .065,
-                    width: MediaQuery.of(context).size.width * .75,
-                    child: Center(
-                        child: Text("TRANS-WOMEN".tr().toString(),
-                            style: TextStyle(
-                                fontSize: 20,
-                                color:
-                                    transWomen ? primaryColor : secondryColor,
-                                fontWeight: FontWeight.bold))),
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      maleMan = false;
-                      femaleWomen = false;
-                      transMan = false;
-                      transWomen = !transWomen;
-                      everyone = false;
-                    });
-                  },
-                ),
-                SizedBox(height: 10),
-                OutlinedButton(
-                  child: Container(
-                    height: MediaQuery.of(context).size.height * .065,
-                    width: MediaQuery.of(context).size.width * .75,
-                    child: Center(
-                        child: Text("EVERYONE".tr().toString(),
-                            style: TextStyle(
-                                fontSize: 20,
-                                color: everyone ? primaryColor : secondryColor,
-                                fontWeight: FontWeight.bold))),
-                  ),
-                  onPressed: () {
-                    setState(() {
-                      maleMan = false;
-                      femaleWomen = false;
-                      transMan = false;
-                      transWomen = false;
-                      everyone = !everyone;
-                    });
-                  },
-                ),
+                // SizedBox(height: 10),
+                // OutlinedButton(
+                //   child: Container(
+                //     height: MediaQuery.of(context).size.height * .065,
+                //     width: MediaQuery.of(context).size.width * .75,
+                //     child: Center(
+                //         child: Text("TRANS-MAN".tr().toString(),
+                //             style: TextStyle(
+                //                 fontSize: 20,
+                //                 color: transMan ? primaryColor : secondryColor,
+                //                 fontWeight: FontWeight.bold))),
+                //   ),
+                //   onPressed: () {
+                //     setState(() {
+                //       maleMan = false;
+                //       femaleWomen = false;
+                //       transMan = !transMan;
+                //       transWomen = false;
+                //       everyone = false;
+                //     });
+                //   },
+                // ),
+                // SizedBox(height: 10),
+                // OutlinedButton(
+                //   child: Container(
+                //     height: MediaQuery.of(context).size.height * .065,
+                //     width: MediaQuery.of(context).size.width * .75,
+                //     child: Center(
+                //         child: Text("TRANS-WOMEN".tr().toString(),
+                //             style: TextStyle(
+                //                 fontSize: 20,
+                //                 color:
+                //                     transWomen ? primaryColor : secondryColor,
+                //                 fontWeight: FontWeight.bold))),
+                //   ),
+                //   onPressed: () {
+                //     setState(() {
+                //       maleMan = false;
+                //       femaleWomen = false;
+                //       transMan = false;
+                //       transWomen = !transWomen;
+                //       everyone = false;
+                //     });
+                //   },
+                // ),
+                // SizedBox(height: 10),
+                // OutlinedButton(
+                //   child: Container(
+                //     height: MediaQuery.of(context).size.height * .065,
+                //     width: MediaQuery.of(context).size.width * .75,
+                //     child: Center(
+                //         child: Text("EVERYONE".tr().toString(),
+                //             style: TextStyle(
+                //                 fontSize: 20,
+                //                 color: everyone ? primaryColor : secondryColor,
+                //                 fontWeight: FontWeight.bold))),
+                //   ),
+                //   onPressed: () {
+                //     setState(() {
+                //       maleMan = false;
+                //       femaleWomen = false;
+                //       transMan = false;
+                //       transWomen = false;
+                //       everyone = !everyone;
+                //     });
+                //   },
+                // ),
                 10.height,
               ],
             ),
@@ -201,23 +202,12 @@ class _SelectInterestState extends State<SelectInterest> {
             child: Align(
               alignment: Alignment.bottomCenter,
               child: InkWell(
-                onTap: (maleMan ||
-                        femaleWomen ||
-                        transMan ||
-                        transWomen ||
-                        everyone)
+                onTap: (femaleWomen)
                     ? () {
                         var userInterestGender;
                         userInterestGender = {
-                          'userInterestGender': maleMan
-                              ? "maleMan"
-                              : femaleWomen
-                                  ? "femaleWomen"
-                                  : transMan
-                                      ? "transMan"
-                                      : transWomen
-                                          ? "transWomen"
-                                          : "everyone",
+                          'userInterestGender':
+                              femaleWomen ? "femaleWomen" : "",
                           'showOnProfile': select
                         };
 
@@ -243,11 +233,7 @@ class _SelectInterestState extends State<SelectInterest> {
                     gradient: LinearGradient(
                       begin: Alignment.topRight,
                       end: Alignment.bottomLeft,
-                      colors: (maleMan ||
-                              femaleWomen ||
-                              transMan ||
-                              transWomen ||
-                              everyone)
+                      colors: (femaleWomen)
                           ? [
                               primaryColor.withOpacity(.5),
                               primaryColor.withOpacity(.8),
@@ -256,11 +242,7 @@ class _SelectInterestState extends State<SelectInterest> {
                             ]
                           : [white, white],
                     ), // No gradient if username is empty
-                    color: (maleMan ||
-                            femaleWomen ||
-                            transMan ||
-                            transWomen ||
-                            everyone)
+                    color: (femaleWomen)
                         ? secondryColor
                         : primaryColor, // Fallback color for empty username
                   ),
@@ -271,11 +253,7 @@ class _SelectInterestState extends State<SelectInterest> {
                       "CONTINUE".tr().toString(),
                       style: TextStyle(
                         fontSize: 15,
-                        color: (maleMan ||
-                                femaleWomen ||
-                                transMan ||
-                                transWomen ||
-                                everyone)
+                        color: (femaleWomen)
                             ? white
                             : secondryColor,
                         fontWeight: FontWeight.bold,

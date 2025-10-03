@@ -130,7 +130,7 @@ class _SignInScreenState extends State<SignInScreen> {
               ),
               8.height,
               Text(
-                "Take a walk on the wild side"
+                "No sausages ever"
                     .tr()
                     .toString(),
                 style: primaryTextStyle(size: 15, color: white),
